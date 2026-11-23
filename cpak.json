@@ -4,7 +4,7 @@
   "name": "Zig SDK",
   "description": "Zig compiler and standard library.",
   "version": "0.16.0",
-  "image": "ghcr.io/containerpak/sdk-zig@sha256:c64aa1bb2723b4e2a78da59548986dcfca203b927a3915c89db85633cd0afef9",
+  "image": "ghcr.io/containerpak/sdk-zig@sha256:af2eba4e15904d3406201dac2062cb61cb3dd3df74427ab217d4eca4042a8e8e",
   "binaries": [
     "/usr/local/bin/zig"
   ],
